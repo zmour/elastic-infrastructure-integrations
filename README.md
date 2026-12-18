@@ -51,6 +51,26 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | `aerospike` | Aerospike | REDESIGN | Issue elastic #9344 ; Datadog |
 | `securitybridge` | SecurityBridge | APPROVE (réserve) | Sentinel (SecurityBridge App) |
 
+Lot 4 ([décision Go / No-Go détaillée](docs/lot4-go-no-go.md)) :
+
+| Package | Produit | Décision | Preuve de demande |
+|---|---|---|---|
+| `bind9` | ISC BIND 9 | APPROVE | Discuss : plusieurs fils ; Sentinel ISC Bind ; Datadog ; Google SecOps |
+| `synology` | Synology DSM | APPROVE | Discuss « send synology device logs to elk » ; Google SecOps : parser Synology |
+| `truenas` | TrueNAS | APPROVE | Google SecOps TRUENAS |
+| `pihole` | Pi-hole | APPROVE | Discuss « Use Elasticsearch with PiHole DNS » ; guide SANS ISC ; Datadog |
+| `clickhouse` | ClickHouse | APPROVE | Datadog clickhouse ; Google SecOps CLICKHOUSE |
+| `rancher` | Rancher | APPROVE | Google SecOps RANCHER_API_AUDIT_LOG |
+| `hashicorp_consul` | HashiCorp Consul | APPROVE | Datadog consul |
+| `varnish` | Varnish Cache | APPROVE | Datadog varnish ; Google SecOps VARNISH_CACHE |
+| `lighttpd` | lighttpd | APPROVE | Datadog lighttpd |
+| `solr` | Apache Solr | APPROVE | Datadog solr |
+| `openstack` | OpenStack (audit CADF) | APPROVE | Datadog openstack |
+| `trino` | Trino / Presto | APPROVE | Datadog presto |
+| `caddy` | Caddy | RESERVE | Preuve faible ; JSON lisible par Custom Logs (risque de couverture générique) |
+| `adguard` | AdGuard Home | HOLD | Preuve de demande à trouver |
+| `openwrt` | OpenWrt | HOLD | Preuve de demande à trouver |
+
 ## Autres familles
 
 - [elastic-identity-integrations](https://github.com/zmour/elastic-identity-integrations) : les sources d'identité, d'IAM et de PAM
